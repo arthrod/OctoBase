@@ -32,13 +32,13 @@ importers:
         version: 18.2.7
       '@vitejs/plugin-react-swc':
         specifier: ^3.3.2
-        version: 3.3.2(vite@4.4.9)
+        version: 3.3.2(vite@4.4.9(@types/node@18.15.10)(terser@5.19.4))
       rollup-plugin-typescript2:
         specifier: ^0.35.0
-        version: 0.35.0(typescript@5.2.2)
+        version: 0.35.0(rollup@3.29.0)(typescript@5.2.2)
       rollup-plugin-visualizer:
         specifier: ^5.9.2
-        version: 5.9.2
+        version: 5.9.2(rollup@3.29.0)
       terser:
         specifier: ^5.19.4
         version: 5.19.4
@@ -50,22 +50,22 @@ importers:
         version: 5.2.2
       vite:
         specifier: ^4.4.9
-        version: 4.4.9(terser@5.19.4)
+        version: 4.4.9(@types/node@18.15.10)(terser@5.19.4)
       vite-plugin-html:
         specifier: ^3.2.0
-        version: 3.2.0(vite@4.4.9)
+        version: 3.2.0(vite@4.4.9(@types/node@18.15.10)(terser@5.19.4))
       vite-plugin-singlefile:
         specifier: ^0.13.5
-        version: 0.13.5(vite@4.4.9)
+        version: 0.13.5(rollup@3.29.0)(vite@4.4.9(@types/node@18.15.10)(terser@5.19.4))
 
   apps/homepage:
     dependencies:
       '@blocksuite/blocks':
         specifier: ^0.5.0
-        version: 0.5.0(@blocksuite/store@0.5.0)(nanoid@4.0.2)(yjs@13.5.51)
+        version: 0.5.0(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))(nanoid@4.0.2)(yjs@13.5.51)
       '@blocksuite/editor':
         specifier: ^0.5.0
-        version: 0.5.0(@blocksuite/blocks@0.5.0)(@blocksuite/store@0.5.0)
+        version: 0.5.0(@blocksuite/blocks@0.5.0(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))(nanoid@4.0.2)(yjs@13.5.51))(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))
       '@blocksuite/store':
         specifier: ^0.5.0
         version: 0.5.0(lit@2.7.4)(yjs@13.5.51)
@@ -74,16 +74,16 @@ importers:
         version: 11.10.6(@types/react@18.0.29)(react@18.2.0)
       '@emotion/styled':
         specifier: ^11.10.6
-        version: 11.10.6(@emotion/react@11.10.6)(@types/react@18.0.29)(react@18.2.0)
+        version: 11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0)
       '@mui/material':
         specifier: ^5.11.14
-        version: 5.11.14(@emotion/react@11.10.6)(@emotion/styled@11.10.6)(@types/react@18.0.29)(react-dom@18.2.0)(react@18.2.0)
+        version: 5.11.14(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@emotion/styled@11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@rich-data/json-plugin':
         specifier: 3.0.0-20230329005843-d296129
-        version: 3.0.0-20230329005843-d296129(@rich-data/viewer@3.0.0-20230329033420-e331425)(react-dom@18.2.0)(react@18.2.0)
+        version: 3.0.0-20230329005843-d296129(@rich-data/viewer@3.0.0-20230329033420-e331425(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@rich-data/viewer':
         specifier: 3.0.0-20230329033420-e331425
-        version: 3.0.0-20230329033420-e331425(react-dom@18.2.0)(react@18.2.0)
+        version: 3.0.0-20230329033420-e331425(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@toeverything/jwt-react':
         specifier: workspace:*
         version: link:../../libs/jwt-react
@@ -104,13 +104,13 @@ importers:
         version: 4.0.2
       next:
         specifier: ^13.2.4
-        version: 13.2.4(react-dom@18.2.0)(react@18.2.0)
+        version: 13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       nextra:
         specifier: ^2.2.20
-        version: 2.2.20(next@13.2.4)(react-dom@18.2.0)(react@18.2.0)
+        version: 2.2.20(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       nextra-theme-docs:
         specifier: ^2.2.20
-        version: 2.2.20(next@13.2.4)(nextra@2.2.20)(react-dom@18.2.0)(react@18.2.0)
+        version: 2.2.20(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(nextra@2.2.20(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react:
         specifier: ^18.2.0
         version: 18.2.0
@@ -135,10 +135,10 @@ importers:
     dependencies:
       '@blocksuite/blocks':
         specifier: ^0.5.0
-        version: 0.5.0(@blocksuite/store@0.5.0)(nanoid@4.0.2)(yjs@13.5.51)
+        version: 0.5.0(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))(nanoid@4.0.2)(yjs@13.5.51)
       '@blocksuite/editor':
         specifier: ^0.5.0
-        version: 0.5.0(@blocksuite/blocks@0.5.0)(@blocksuite/store@0.5.0)
+        version: 0.5.0(@blocksuite/blocks@0.5.0(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))(nanoid@4.0.2)(yjs@13.5.51))(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))
       '@blocksuite/store':
         specifier: ^0.5.0
         version: 0.5.0(lit@2.7.4)(yjs@13.5.51)
@@ -166,13 +166,13 @@ importers:
         version: 18.0.11
       '@typescript-eslint/eslint-plugin':
         specifier: ^5.57.1
-        version: 5.57.1(@typescript-eslint/parser@5.57.1)(eslint@8.38.0)(typescript@5.0.2)
+        version: 5.57.1(@typescript-eslint/parser@5.57.1(eslint@8.38.0)(typescript@5.0.2))(eslint@8.38.0)(typescript@5.0.2)
       '@typescript-eslint/parser':
         specifier: ^5.57.1
         version: 5.57.1(eslint@8.38.0)(typescript@5.0.2)
       '@vitejs/plugin-react':
         specifier: ^4.0.0
-        version: 4.0.0(vite@4.3.2)
+        version: 4.0.0(vite@4.3.2(@types/node@18.15.10)(terser@5.19.4))
       eslint:
         specifier: ^8.38.0
         version: 8.38.0
@@ -187,7 +187,7 @@ importers:
         version: 5.0.2
       vite:
         specifier: ^4.3.2
-        version: 4.3.2(terser@5.19.4)
+        version: 4.3.2(@types/node@18.15.10)(terser@5.19.4)
 
   libs/jwt:
     dependencies:
@@ -210,8 +210,8 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0
       uuid:
-        specifier: ^9.0.0
-        version: 9.0.0
+        specifier: ^14.0.0
+        version: 14.0.0
       y-protocols:
         specifier: ^1.0.5
         version: 1.0.5
@@ -221,7 +221,7 @@ importers:
     devDependencies:
       '@rollup/plugin-replace':
         specifier: ^5.0.2
-        version: 5.0.2
+        version: 5.0.2(rollup@3.29.0)
       '@types/debug':
         specifier: ^4.1.7
         version: 4.1.7
@@ -445,8 +445,6 @@ packages:
     peerDependenciesMeta:
       '@types/react':
         optional: true
-      react:
-        optional: true
 
   '@emotion/serialize@1.1.1':
     resolution: {integrity: sha512-Zl/0LFggN7+L1liljxXdsVSVlg6E/Z/olVWpfxUTxOAmi8NU7YoeWeLfi1RmnB2TATHoaWwIBRoL+FvAJiTUQA==}
@@ -463,8 +461,6 @@ packages:
     peerDependenciesMeta:
       '@types/react':
         optional: true
-      react:
-        optional: true
 
   '@emotion/unitless@0.8.0':
     resolution: {integrity: sha512-VINS5vEYAscRl2ZUDiT3uMPlrFQupiKgHz5AA4bCH1miKBg4qtwkim1qPmJj/4WG6TreYMY111rEFsjupcOKHw==}
@@ -473,9 +469,6 @@ packages:
     resolution: {integrity: sha512-1eEgUGmkaljiBnRMTdksDV1W4kUnmwgp7X9G8B++9GYwl1lUdqSndSriIrTJ0N7LQaoauY9JJ2yhiOYK5+NI4A==}
     peerDependencies:
       react: '>=16.8.0'
-    peerDependenciesMeta:
-      react:
-        optional: true
 
   '@emotion/utils@1.2.0':
     resolution: {integrity: sha512-sn3WH53Kzpw8oQ5mgMmIzzyAaH2ZqFEbozVVBSYp538E06OSE6ytOp7pRAjNQR+Q/orwqdQYJSe2m3hCOeznkw==}
@@ -771,15 +764,11 @@ packages:
     peerDependencies:
       react: ^16 || ^17 || ^18
       react-dom: ^16 || ^17 || ^18
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   '@humanwhocodes/config-array@0.11.8':
     resolution: {integrity: sha512-UybHIJzJnR5Qc/MsD9Kr+RpO2h+/P1GhOwdiLPXK5TWk5sgTdu88bTD9UP+CKbPPh5Rni1u0GjAdYQLemG8g+g==}
     engines: {node: '>=10.10.0'}
+    deprecated: Use @eslint/config-array instead
 
   '@humanwhocodes/module-importer@1.0.1':
     resolution: {integrity: sha512-bxveV4V8v5Yb4ncFTT3rPSgZBOpCkjfK0y4oVVVJwIuDVBRMDXrPyXRL988i5ap9m9bnyEEjWfm5WkBmtffLfA==}
@@ -787,6 +776,7 @@ packages:
 
   '@humanwhocodes/object-schema@1.2.1':
     resolution: {integrity: sha512-ZnQMnLV4e7hDlUvw8H+U8ASL02SS2Gn6+9Ac3wGGLIe7+je2AeAOxPY+izIPJDfFDb7eDjev0Us8MO1iFRN8hA==}
+    deprecated: Use @eslint/object-schema instead
 
   '@jridgewell/gen-mapping@0.3.2':
     resolution: {integrity: sha512-mh65xKQAzI6iBcFzwv28KVWSmCkdRBWoOh+bYQGW3+6OZvbbN3TqMGo5hqYxQniRcH9F2VZIoJCm4pa3BPDK/A==}
@@ -822,23 +812,17 @@ packages:
     resolution: {integrity: sha512-zQH//gdOmuu7nt2oJR29vFhDv88oGPmVw6BggmrHeMI+xgEkp1B2dX9/bMBSYtK0dyLX/aOmesKS09g222K1/g==}
     peerDependencies:
       react: '>=16'
-    peerDependenciesMeta:
-      react:
-        optional: true
 
   '@mui/base@5.0.0-alpha.122':
     resolution: {integrity: sha512-IgZEFQyHa39J1+Q3tekVdhPuUm1fr3icddaNLmiAIeYTVXmR7KR5FhBAIL0P+4shlPq0liUPGlXryoTm0iCeFg==}
     engines: {node: '>=12.0.0'}
+    deprecated: This package has been replaced by @base-ui/react
     peerDependencies:
       '@types/react': ^17.0.0 || ^18.0.0
       react: ^17.0.0 || ^18.0.0
       react-dom: ^17.0.0 || ^18.0.0
     peerDependenciesMeta:
       '@types/react':
-        optional: true
-      react:
-        optional: true
-      react-dom:
         optional: true
 
   '@mui/core-downloads-tracker@5.11.14':
@@ -860,10 +844,6 @@ packages:
         optional: true
       '@types/react':
         optional: true
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   '@mui/private-theming@5.11.13':
     resolution: {integrity: sha512-PJnYNKzW5LIx3R+Zsp6WZVPs6w5sEKJ7mgLNnUXuYB1zo5aX71FVLtV7geyPXRcaN2tsoRNK7h444ED0t7cIjA==}
@@ -873,8 +853,6 @@ packages:
       react: ^17.0.0 || ^18.0.0
     peerDependenciesMeta:
       '@types/react':
-        optional: true
-      react:
         optional: true
 
   '@mui/styled-engine@5.11.11':
@@ -888,8 +866,6 @@ packages:
       '@emotion/react':
         optional: true
       '@emotion/styled':
-        optional: true
-      react:
         optional: true
 
   '@mui/system@5.11.14':
@@ -907,8 +883,6 @@ packages:
         optional: true
       '@types/react':
         optional: true
-      react:
-        optional: true
 
   '@mui/types@7.2.3':
     resolution: {integrity: sha512-tZ+CQggbe9Ol7e/Fs5RcKwg/woU+o8DCtOnccX6KmbBc7YrfqMYEYuaIcXHuhpT880QwNkZZ3wQwvtlDFA2yOw==}
@@ -923,9 +897,6 @@ packages:
     engines: {node: '>=12.0.0'}
     peerDependencies:
       react: ^17.0.0 || ^18.0.0
-    peerDependenciesMeta:
-      react:
-        optional: true
 
   '@napi-rs/simple-git-android-arm-eabi@0.1.8':
     resolution: {integrity: sha512-JJCejHBB1G6O8nxjQLT4quWCcvLpC3oRdJJ9G3MFYSCoYS8i1bWCWeU+K7Br+xT+D6s1t9q8kNJAwJv9Ygpi0g==}
@@ -1090,12 +1061,9 @@ packages:
     resolution: {integrity: sha512-oGB+UxlgWcgQkgwo8GcEGwemoTFt3FIO9ababBmaGwXIoBKZ+GTy0pP185beGg7Llih/NSHSV2XAs1lnznocSg==}
     engines: {node: '>= 8'}
 
-  '@nolyfill/has@1.0.21':
-    resolution: {integrity: sha512-Sf8iFaegjGp29hQVQjIc+nDR0uWqGkHsFC3jsUigFwGjpafgMaBtL++DpTU9jYAKDJEvslR1szl8qJjNGlhgcw==}
+  '@nolyfill/has@1.0.44':
+    resolution: {integrity: sha512-qcbuZimOtHH4FEVLZGzaN4LtKxZZMHW+zHdruVr3+e8FEx21QLQbEenqLwQwMrXDr4q5W1PJXPGU4K/xKAz1Qg==}
     engines: {node: '>=12.4.0'}
-
-  '@nolyfill/shared@1.0.21':
-    resolution: {integrity: sha512-qDc/NoaFU23E0hhiDPeUrvWzTXIPE+RbvRQtRWSeHHNmCIgYI9HS1jKzNYNJxv4jvZ/1VmM3L6rNVxbj+LBMNA==}
 
   '@popperjs/core@2.11.6':
     resolution: {integrity: sha512-50/17A98tWUfQ176raKiOGXuYpLyyVMkxxG6oylzL3BPOlA6ADGdK7EYunSa4I064xerltq9TGXs8HmOk5E+vw==}
@@ -1106,22 +1074,12 @@ packages:
       '@rich-data/viewer': ^3.0.0-20230329005843-d296129
       react: ^18
       react-dom: ^18
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   '@rich-data/viewer@3.0.0-20230329033420-e331425':
     resolution: {integrity: sha512-0QuZICgH4KteV+89kxLWgCmmN/Az9kIC4oxdftnoejbt3sYx8CGImVlLZEXLj+4bSRO6skgY7UTddShQ3PfRBA==}
     peerDependencies:
       react: ^18
       react-dom: ^18
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   '@rollup/plugin-replace@5.0.2':
     resolution: {integrity: sha512-M9YXNekv/C/iHHK+cvORzfRYfPbq0RDD8r0G+bMiTXjNGKulPnCT9O3Ss46WfhI6ZOCgApOP7xAdmCQJ+U2LAA==}
@@ -1224,9 +1182,6 @@ packages:
     resolution: {integrity: sha512-F4HyBIoC3DvIPmjP9ienurvSWhQOajDuTc3C5F7UfjhBkom3cAuJfDWH2tqGAfNrhjvG4X3ERR2dxOWLpegsiA==}
     peerDependencies:
       react: ^16.5.1 || ^17.0.0 || ^18.0.0
-    peerDependenciesMeta:
-      react:
-        optional: true
 
   '@tabler/icons@2.18.0':
     resolution: {integrity: sha512-N7a20mwbhrFXNqvd8Rxa0Btwu1Li5rQbqdIi3mzt5HRjP25PbyYuTU2BXbu8yMEnUk018Gi13gpS/jlMgXFuOw==}
@@ -1376,26 +1331,22 @@ packages:
     resolution: {integrity: sha512-VJFWY5sfoZerQRvJrh518h3AcQt6f/yTuWn4/TRB+dqmYU0NX1qz7qM5Wfd+gOQqUzQW4gxKqKN3KpE/P3+zrA==}
     peerDependencies:
       vite: ^4
-    peerDependenciesMeta:
-      vite:
-        optional: true
 
   '@vitejs/plugin-react@4.0.0':
     resolution: {integrity: sha512-HX0XzMjL3hhOYm+0s95pb0Z7F8O81G7joUHgfDd/9J/ZZf5k4xX6QAMFkKsHFxaHlf6X7GD7+XuaZ66ULiJuhQ==}
     engines: {node: ^14.18.0 || >=16.0.0}
     peerDependencies:
       vite: ^4.2.0
-    peerDependenciesMeta:
-      vite:
-        optional: true
 
   abstract-leveldown@6.2.3:
     resolution: {integrity: sha512-BsLm5vFMRUrrLeCcRc+G0t2qOaTzpoJQLOubq2XM72eNpjF5UdU5o/5NvlNhx95XHcAvcl8OMXr4mlg/fRgUXQ==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   abstract-leveldown@6.3.0:
     resolution: {integrity: sha512-TU5nlYgta8YrBMNpc9FwQzRbiXsj49gsALsXadbGHt9CROPzX5fB0rWDR5mtdpOOKa5XqRFpbj1QroPAoPzVjQ==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   acorn-jsx@5.3.2:
     resolution: {integrity: sha512-rq9s+JNhf0IChjtDXxllJ7g41oZk5SlXtp0LHwyA5cejwn7vKmKp4pPri6YEePv2PU65sAsegbXtIinmDFDXgQ==}
@@ -1584,7 +1535,7 @@ packages:
     resolution: {integrity: sha512-Yk1An4qzo5++Cu6peT9PsmRKIU8tALpmdoE09n//AfGQFcPfx21/tMGMsmKYmLJWaBJrGOJ5Jz5hoU+7cZZUWQ==}
 
   concat-map@0.0.1:
-    resolution: {integrity: sha1-2Klr13/Wjfd5OnMDajug1UBdR3s=}
+    resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
   concurrently@8.0.1:
     resolution: {integrity: sha512-Sh8bGQMEL0TAmAm2meAXMjcASHZa7V0xXQVDBLknCPa9TPtkY9yYs+0cnGGgfdkW0SV1Mlg+hVGfXcoI8d3MJA==}
@@ -1644,6 +1595,7 @@ packages:
   deferred-leveldown@5.3.0:
     resolution: {integrity: sha512-a59VOT+oDy7vtAbLRCZwWgxu2BaCfd5Hk7wxJd48ei7I+nsg8Orlb9CLG0PMZienk9BSUKgeAqkO2+Lw+1+Ukw==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   define-lazy-prop@2.0.0:
     resolution: {integrity: sha512-Ds09qNh8yw3khSjiJjiUInaGX9xlqZDY7JVryGxdxV7NPeuqQfplOpQ66yJFZut3jLa5zOwkXw1g9EI2uKh4Og==}
@@ -1709,6 +1661,7 @@ packages:
   encoding-down@6.3.0:
     resolution: {integrity: sha512-QKrV0iKR6MZVJV08QY0wp1e7vF6QbhnbQhb07bwpEyuz4uZiZgPlEGdkCROuFkUwdxlFaiPIhjyarH1ee/3vhw==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   entities@2.2.0:
     resolution: {integrity: sha512-p92if5Nz619I0w+akJrLZH0MX0Pb5DX39XOwQTtXSdQQOaYH03S1uIQp4mhOZtAXrxq4ViO67YTiLBo2638o9A==}
@@ -1775,6 +1728,7 @@ packages:
   eslint@8.38.0:
     resolution: {integrity: sha512-pIdsD2jwlUGf/U38Jv97t8lq6HpaU/G9NKbYmpWpZGw3LdTNhZLbJePqxOXGB5+JEKfOPU/XLxYxFh03nr1KTg==}
     engines: {node: ^12.22.0 || ^14.17.0 || >=16.0.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
 
   espree@9.5.1:
@@ -1950,6 +1904,7 @@ packages:
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@11.12.0:
     resolution: {integrity: sha512-WOBp/EEGUiIsJSp7wcv/y6MO+lV9UoncWqxuFfm8eBwzWNgyfBd6Gz+IeKQ9jCmyhoH99g15M3T+QaVHFjizVA==}
@@ -2051,6 +2006,7 @@ packages:
 
   inflight@1.0.6:
     resolution: {integrity: sha512-k92I/b08q4wvFscXCLvqfsHCrjrF7yiXsQuIVvVE7N82W3+aqpzuUdBbfhWcy/FZR3/4IgflMgKLOsvPDrGCJA==}
+    deprecated: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
 
   inherits@2.0.4:
     resolution: {integrity: sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==}
@@ -2060,6 +2016,7 @@ packages:
 
   intersection-observer@0.12.2:
     resolution: {integrity: sha512-7m1vEcPCxXYI8HqnL8CKI6siDyD+eIWSwgB3DZA+ZTogxk9I4CDnj4wilt9x/+/QbHI4YG5YZNmC6458/e9Ktg==}
+    deprecated: The Intersection Observer polyfill is no longer needed and can safely be removed. Intersection Observer has been Baseline since 2019.
 
   is-alphabetical@2.0.1:
     resolution: {integrity: sha512-FWyyY60MeTNyeSRpkM2Iry0G9hpr7/9kD40mD/cGQEuilcZYS4okz8SN2Q6rLCJ8gbCt6fN+rC+6tMGS99LaxQ==}
@@ -2233,14 +2190,17 @@ packages:
   level-codec@9.0.2:
     resolution: {integrity: sha512-UyIwNb1lJBChJnGfjmO0OR+ezh2iVu1Kas3nvBS/BzGnx79dv6g7unpKIDNPMhfdTEGoc7mC8uAu51XEtX+FHQ==}
     engines: {node: '>=6'}
+    deprecated: Superseded by level-transcoder (https://github.com/Level/community#faq)
 
   level-concat-iterator@2.0.1:
     resolution: {integrity: sha512-OTKKOqeav2QWcERMJR7IS9CUo1sHnke2C0gkSmcR7QuEtFNLLzHQAvnMw8ykvEcv0Qtkg0p7FOwP1v9e5Smdcw==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   level-errors@2.0.1:
     resolution: {integrity: sha512-UVprBJXite4gPS+3VznfgDSU8PTRuVX0NXwoWW50KLxd2yw4Y1t2JUR5In1itQnudZqRMT9DlAM3Q//9NCjCFw==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   level-iterator-stream@4.0.2:
     resolution: {integrity: sha512-ZSthfEqzGSOMWoUGhTXdX9jv26d32XJuHz/5YnuHZzH6wldfWMOVwI9TBtKcya4BKTyTt3XVA0A3cF3q5CY30Q==}
@@ -2248,10 +2208,12 @@ packages:
 
   level-js@5.0.2:
     resolution: {integrity: sha512-SnBIDo2pdO5VXh02ZmtAyPP6/+6YTJg2ibLtl9C34pWvmtMEmRTWpra+qO/hifkUtBTOtfx6S9vLDjBsBK4gRg==}
+    deprecated: Superseded by browser-level (https://github.com/Level/community#faq)
 
   level-packager@5.1.1:
     resolution: {integrity: sha512-HMwMaQPlTC1IlcwT3+swhqf/NUO+ZhXVz6TY1zZIIZlIR0YSn8GtAAWmIvKjNY16ZkEg/JcpAuQskxsXqC0yOQ==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   level-supports@1.0.1:
     resolution: {integrity: sha512-rXM7GYnW8gsl1vedTJIbzOrRv85c/2uCMpiiCzO2fndd06U/kUXEEU9evYn4zFggBOg36IsBW8LzqIpETwwQzg==}
@@ -2264,10 +2226,12 @@ packages:
   leveldown@5.6.0:
     resolution: {integrity: sha512-iB8O/7Db9lPaITU1aA2txU/cBEXAt4vWwKQRrrWuS6XDgbP4QZGj9BL2aNbwb002atoQ/lIotJkfyzz+ygQnUQ==}
     engines: {node: '>=8.6.0'}
+    deprecated: Superseded by classic-level (https://github.com/Level/community#faq)
 
   levelup@4.4.0:
     resolution: {integrity: sha512-94++VFO3qN95cM/d6eBXvd894oJE0w3cInq9USsyQzzoJxmiYzPAocNcuGCPGGjoXqDVJcr3C1jzt1TSjyaiLQ==}
     engines: {node: '>=6'}
+    deprecated: Superseded by abstract-level (https://github.com/Level/community#faq)
 
   levn@0.4.1:
     resolution: {integrity: sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ==}
@@ -2303,6 +2267,7 @@ packages:
 
   lodash.get@4.4.2:
     resolution: {integrity: sha512-z+Uw/vLuy6gQe8cfaFWD7p0wVv8fJl3mbzXh33RS+0oW2wvUqiRXiQ69gLWSLpgB5/6sU+r6BlQR0MBILadqTQ==}
+    deprecated: This package is deprecated. Use the optional chaining (?.) operator instead.
 
   lodash.merge@4.6.2:
     resolution: {integrity: sha512-0KpjqXRVvrYyCsX1swR/XTK0va6VQkQM6MNo7PqW77ByjAhoARA8EfrP1N4+KlKj8YS0ZUCtRT/YUuhyYDujIQ==}
@@ -2573,11 +2538,6 @@ packages:
     peerDependencies:
       react: '>=16.x <=18.x'
       react-dom: '>=16.x <=18.x'
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   next-seo@5.15.0:
     resolution: {integrity: sha512-LGbcY91yDKGMb7YI+28n3g+RuChUkt6pXNpa8FkfKkEmNiJkeRDEXTnnjVtwT9FmMhG6NH8qwHTelGrlYm9rgg==}
@@ -2585,11 +2545,6 @@ packages:
       next: ^8.1.1-canary.54 || >=9.0.0
       react: '>=16.0.0'
       react-dom: '>=16.0.0'
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   next-themes@0.2.1:
     resolution: {integrity: sha512-B+AKNfYNIzh0vqQQKqQItTS8evEouKD7H5Hj3kmuPERwddR2TxvDSFZuTj6T7Jfn1oyeUyJMydPl1Bkxkh0W7A==}
@@ -2597,11 +2552,6 @@ packages:
       next: '*'
       react: '*'
       react-dom: '*'
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   next@13.2.4:
     resolution: {integrity: sha512-g1I30317cThkEpvzfXujf0O4wtaQHtDCLhlivwlTJ885Ld+eOgcz7r3TGQzeU+cSRoNHtD8tsJgzxVdYojFssw==}
@@ -2621,10 +2571,6 @@ packages:
         optional: true
       node-sass:
         optional: true
-      react:
-        optional: true
-      react-dom:
-        optional: true
       sass:
         optional: true
 
@@ -2635,11 +2581,6 @@ packages:
       nextra: 2.2.20
       react: '>=16.13.1'
       react-dom: '>=16.13.1'
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   nextra@2.2.20:
     resolution: {integrity: sha512-V5P5UHvA7GvISziJSEMVV9jCDBm1aMlez3XqKPzvr/aIrugfnIPBhGrFh2YjpXp5FspldgTS8lbZVf36Alonhg==}
@@ -2647,11 +2588,6 @@ packages:
       next: '>=9.5.3'
       react: '>=16.13.1'
       react-dom: '>=16.13.1'
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   no-case@3.0.4:
     resolution: {integrity: sha512-fgAN3jGAh+RoxUGZHTSOLJIqUc2wmoBwGR4tbpNAKmmovFoWq0OdRkb0VkldReO2a2iBT/OEulG9XSUc10r3zg==}
@@ -2831,9 +2767,6 @@ packages:
     resolution: {integrity: sha512-6IMTriUmvsjHUjNtEDudZfuDQUoWXVxKHhlEGSk81n4YFS+r/Kl99wXiwlVXtPBtJenozv2P+hxDsw9eA7Xo6g==}
     peerDependencies:
       react: ^18.2.0
-    peerDependenciesMeta:
-      react:
-        optional: true
 
   react-is@16.13.1:
     resolution: {integrity: sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==}
@@ -2850,11 +2783,6 @@ packages:
     peerDependencies:
       react: '>=16.6.0'
       react-dom: '>=16.6.0'
-    peerDependenciesMeta:
-      react:
-        optional: true
-      react-dom:
-        optional: true
 
   react@18.2.0:
     resolution: {integrity: sha512-/3IjMdb2L9QbBdWiW5e3P2/npwMBaU9mHCSCUzNln0ZCYbcfTsGbTJrU/kGemdH2IWmB2ioZ+zkxtmq6g09fGQ==}
@@ -2925,6 +2853,7 @@ packages:
 
   rimraf@3.0.2:
     resolution: {integrity: sha512-JZkJMZkAGFFPP2YqXZXPbMlMBgsxzE8ILs4lMIX/2o0L9UBw9O/Y3o6wFw/i9YLapcUJWwqbi3kdxIPdC62TIA==}
+    deprecated: Rimraf versions prior to v4 are no longer supported
     hasBin: true
 
   rollup-plugin-typescript2@0.35.0:
@@ -2932,9 +2861,6 @@ packages:
     peerDependencies:
       rollup: '>=1.26.3'
       typescript: '>=2.4.0'
-    peerDependenciesMeta:
-      rollup:
-        optional: true
 
   rollup-plugin-visualizer@5.9.2:
     resolution: {integrity: sha512-waHktD5mlWrYFrhOLbti4YgQCn1uR24nYsNuXxg7LkPH8KdTXVWR9DNY1WU0QqokyMixVXJS4J04HNrVTMP01A==}
@@ -3098,8 +3024,6 @@ packages:
       '@babel/core':
         optional: true
       babel-plugin-macros:
-        optional: true
-      react:
         optional: true
 
   stylis@4.1.3:
@@ -3288,8 +3212,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  uuid@9.0.0:
-    resolution: {integrity: sha512-MXcSTerfPa4uqyzStbRoTgt5XIe3x5+42+q1sDuy3R5MDk66URdLMOZe5aPX/SQd+kuYAh0FdP/pO28IkQyTeg==}
+  uuid@14.0.0:
+    resolution: {integrity: sha512-Qo+uWgilfSmAhXCMav1uYFynlQO7fMFiMVZsQqZRMIXp0O7rR7qjkj+cPvBHLgBqi960QCoo/PH2/6ZtVqKvrg==}
     hasBin: true
 
   uvu@0.5.6:
@@ -3313,9 +3237,6 @@ packages:
     resolution: {integrity: sha512-2VLCeDiHmV/BqqNn5h2V+4280KRgQzCFN47cst3WiNK848klESPQnzuC3okH5XHtgwHH/6s1Ho/YV6yIO0pgoQ==}
     peerDependencies:
       vite: '>=2.0.0'
-    peerDependenciesMeta:
-      vite:
-        optional: true
 
   vite-plugin-singlefile@0.13.5:
     resolution: {integrity: sha512-y/aRGh8qHmw2f1IhaI/C6PJAaov47ESYDvUv1am1YHMhpY+19B5k5Odp8P+tgs+zhfvak6QB1ykrALQErEAo7g==}
@@ -3323,11 +3244,6 @@ packages:
     peerDependencies:
       rollup: '>=2.79.0'
       vite: '>=3.2.0'
-    peerDependenciesMeta:
-      rollup:
-        optional: true
-      vite:
-        optional: true
 
   vite@4.3.2:
     resolution: {integrity: sha512-9R53Mf+TBoXCYejcL+qFbZde+eZveQLDYd9XgULILLC1a5ZwPaqgmdVpL8/uvw2BM/1TzetWjglwm+3RO+xTyw==}
@@ -3664,7 +3580,7 @@ snapshots:
       '@babel/helper-validator-identifier': 7.19.1
       to-fast-properties: 2.0.0
 
-  '@blocksuite/blocks@0.5.0(@blocksuite/store@0.5.0)(nanoid@4.0.2)(yjs@13.5.51)':
+  '@blocksuite/blocks@0.5.0(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))(nanoid@4.0.2)(yjs@13.5.51)':
     dependencies:
       '@blocksuite/connector': 0.5.0
       '@blocksuite/global': 0.5.0(lit@2.7.4)
@@ -3684,9 +3600,9 @@ snapshots:
 
   '@blocksuite/connector@0.5.0': {}
 
-  '@blocksuite/editor@0.5.0(@blocksuite/blocks@0.5.0)(@blocksuite/store@0.5.0)':
+  '@blocksuite/editor@0.5.0(@blocksuite/blocks@0.5.0(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))(nanoid@4.0.2)(yjs@13.5.51))(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))':
     dependencies:
-      '@blocksuite/blocks': 0.5.0(@blocksuite/store@0.5.0)(nanoid@4.0.2)(yjs@13.5.51)
+      '@blocksuite/blocks': 0.5.0(@blocksuite/store@0.5.0(lit@2.7.4)(yjs@13.5.51))(nanoid@4.0.2)(yjs@13.5.51)
       '@blocksuite/global': 0.5.0(lit@2.7.4)
       '@blocksuite/store': 0.5.0(lit@2.7.4)(yjs@13.5.51)
       lit: 2.7.4
@@ -3696,8 +3612,9 @@ snapshots:
   '@blocksuite/global@0.5.0(lit@2.7.4)':
     dependencies:
       ansi-colors: 4.1.3
-      lit: 2.7.4
       zod: 3.21.4
+    optionalDependencies:
+      lit: 2.7.4
 
   '@blocksuite/phasor@0.5.0(lit@2.7.4)(nanoid@4.0.2)(yjs@13.5.51)':
     dependencies:
@@ -3776,9 +3693,10 @@ snapshots:
       '@emotion/use-insertion-effect-with-fallbacks': 1.0.0(react@18.2.0)
       '@emotion/utils': 1.2.0
       '@emotion/weak-memoize': 0.3.0
-      '@types/react': 18.0.29
       hoist-non-react-statics: 3.3.2
       react: 18.2.0
+    optionalDependencies:
+      '@types/react': 18.0.29
 
   '@emotion/serialize@1.1.1':
     dependencies:
@@ -3790,7 +3708,7 @@ snapshots:
 
   '@emotion/sheet@1.2.1': {}
 
-  '@emotion/styled@11.10.6(@emotion/react@11.10.6)(@types/react@18.0.29)(react@18.2.0)':
+  '@emotion/styled@11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.21.0
       '@emotion/babel-plugin': 11.10.6
@@ -3799,8 +3717,9 @@ snapshots:
       '@emotion/serialize': 1.1.1
       '@emotion/use-insertion-effect-with-fallbacks': 1.0.0(react@18.2.0)
       '@emotion/utils': 1.2.0
-      '@types/react': 18.0.29
       react: 18.2.0
+    optionalDependencies:
+      '@types/react': 18.0.29
 
   '@emotion/unitless@0.8.0': {}
 
@@ -3967,7 +3886,7 @@ snapshots:
 
   '@eslint/js@8.38.0': {}
 
-  '@headlessui/react@1.7.13(react-dom@18.2.0)(react@18.2.0)':
+  '@headlessui/react@1.7.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       client-only: 0.0.1
       react: 18.2.0
@@ -4041,33 +3960,31 @@ snapshots:
       '@types/react': 18.2.21
       react: 18.2.0
 
-  '@mui/base@5.0.0-alpha.122(@types/react@18.0.29)(react-dom@18.2.0)(react@18.2.0)':
+  '@mui/base@5.0.0-alpha.122(@types/react@18.0.29)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.21.0
       '@emotion/is-prop-valid': 1.2.0
       '@mui/types': 7.2.3(@types/react@18.0.29)
       '@mui/utils': 5.11.13(react@18.2.0)
       '@popperjs/core': 2.11.6
-      '@types/react': 18.0.29
       clsx: 1.2.1
       prop-types: 15.8.1
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
       react-is: 18.2.0
+    optionalDependencies:
+      '@types/react': 18.0.29
 
   '@mui/core-downloads-tracker@5.11.14': {}
 
-  '@mui/material@5.11.14(@emotion/react@11.10.6)(@emotion/styled@11.10.6)(@types/react@18.0.29)(react-dom@18.2.0)(react@18.2.0)':
+  '@mui/material@5.11.14(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@emotion/styled@11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.21.0
-      '@emotion/react': 11.10.6(@types/react@18.0.29)(react@18.2.0)
-      '@emotion/styled': 11.10.6(@emotion/react@11.10.6)(@types/react@18.0.29)(react@18.2.0)
-      '@mui/base': 5.0.0-alpha.122(@types/react@18.0.29)(react-dom@18.2.0)(react@18.2.0)
+      '@mui/base': 5.0.0-alpha.122(@types/react@18.0.29)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@mui/core-downloads-tracker': 5.11.14
-      '@mui/system': 5.11.14(@emotion/react@11.10.6)(@emotion/styled@11.10.6)(@types/react@18.0.29)(react@18.2.0)
+      '@mui/system': 5.11.14(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@emotion/styled@11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0)
       '@mui/types': 7.2.3(@types/react@18.0.29)
       '@mui/utils': 5.11.13(react@18.2.0)
-      '@types/react': 18.0.29
       '@types/react-transition-group': 4.4.5
       clsx: 1.2.1
       csstype: 3.1.1
@@ -4075,43 +3992,50 @@ snapshots:
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
       react-is: 18.2.0
-      react-transition-group: 4.4.5(react-dom@18.2.0)(react@18.2.0)
+      react-transition-group: 4.4.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+    optionalDependencies:
+      '@emotion/react': 11.10.6(@types/react@18.0.29)(react@18.2.0)
+      '@emotion/styled': 11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0)
+      '@types/react': 18.0.29
 
   '@mui/private-theming@5.11.13(@types/react@18.0.29)(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.21.0
       '@mui/utils': 5.11.13(react@18.2.0)
-      '@types/react': 18.0.29
       prop-types: 15.8.1
       react: 18.2.0
+    optionalDependencies:
+      '@types/react': 18.0.29
 
-  '@mui/styled-engine@5.11.11(@emotion/react@11.10.6)(@emotion/styled@11.10.6)(react@18.2.0)':
+  '@mui/styled-engine@5.11.11(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@emotion/styled@11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0))(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.21.0
       '@emotion/cache': 11.10.5
-      '@emotion/react': 11.10.6(@types/react@18.0.29)(react@18.2.0)
-      '@emotion/styled': 11.10.6(@emotion/react@11.10.6)(@types/react@18.0.29)(react@18.2.0)
       csstype: 3.1.1
       prop-types: 15.8.1
       react: 18.2.0
+    optionalDependencies:
+      '@emotion/react': 11.10.6(@types/react@18.0.29)(react@18.2.0)
+      '@emotion/styled': 11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0)
 
-  '@mui/system@5.11.14(@emotion/react@11.10.6)(@emotion/styled@11.10.6)(@types/react@18.0.29)(react@18.2.0)':
+  '@mui/system@5.11.14(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@emotion/styled@11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0)':
     dependencies:
       '@babel/runtime': 7.21.0
-      '@emotion/react': 11.10.6(@types/react@18.0.29)(react@18.2.0)
-      '@emotion/styled': 11.10.6(@emotion/react@11.10.6)(@types/react@18.0.29)(react@18.2.0)
       '@mui/private-theming': 5.11.13(@types/react@18.0.29)(react@18.2.0)
-      '@mui/styled-engine': 5.11.11(@emotion/react@11.10.6)(@emotion/styled@11.10.6)(react@18.2.0)
+      '@mui/styled-engine': 5.11.11(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@emotion/styled@11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0))(react@18.2.0)
       '@mui/types': 7.2.3(@types/react@18.0.29)
       '@mui/utils': 5.11.13(react@18.2.0)
-      '@types/react': 18.0.29
       clsx: 1.2.1
       csstype: 3.1.1
       prop-types: 15.8.1
       react: 18.2.0
+    optionalDependencies:
+      '@emotion/react': 11.10.6(@types/react@18.0.29)(react@18.2.0)
+      '@emotion/styled': 11.10.6(@emotion/react@11.10.6(@types/react@18.0.29)(react@18.2.0))(@types/react@18.0.29)(react@18.2.0)
+      '@types/react': 18.0.29
 
   '@mui/types@7.2.3(@types/react@18.0.29)':
-    dependencies:
+    optionalDependencies:
       '@types/react': 18.0.29
 
   '@mui/utils@5.11.13(react@18.2.0)':
@@ -4223,44 +4147,44 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.15.0
 
-  '@nolyfill/has@1.0.21':
-    dependencies:
-      '@nolyfill/shared': 1.0.21
-
-  '@nolyfill/shared@1.0.21': {}
+  '@nolyfill/has@1.0.44': {}
 
   '@popperjs/core@2.11.6': {}
 
-  '@rich-data/json-plugin@3.0.0-20230329005843-d296129(@rich-data/viewer@3.0.0-20230329033420-e331425)(react-dom@18.2.0)(react@18.2.0)':
+  '@rich-data/json-plugin@3.0.0-20230329005843-d296129(@rich-data/viewer@3.0.0-20230329033420-e331425(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
-      '@rich-data/viewer': 3.0.0-20230329033420-e331425(react-dom@18.2.0)(react@18.2.0)
+      '@rich-data/viewer': 3.0.0-20230329033420-e331425(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@tabler/icons-react': 2.18.0(react@18.2.0)
       clsx: 1.2.1
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@rich-data/viewer@3.0.0-20230329033420-e331425(react-dom@18.2.0)(react@18.2.0)':
+  '@rich-data/viewer@3.0.0-20230329033420-e331425(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
     dependencies:
       clsx: 1.2.1
       jotai: 2.0.4(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  '@rollup/plugin-replace@5.0.2':
+  '@rollup/plugin-replace@5.0.2(rollup@3.29.0)':
     dependencies:
-      '@rollup/pluginutils': 5.0.2
+      '@rollup/pluginutils': 5.0.2(rollup@3.29.0)
       magic-string: 0.27.0
+    optionalDependencies:
+      rollup: 3.29.0
 
   '@rollup/pluginutils@4.2.1':
     dependencies:
       estree-walker: 2.0.2
       picomatch: 2.3.1
 
-  '@rollup/pluginutils@5.0.2':
+  '@rollup/pluginutils@5.0.2(rollup@3.29.0)':
     dependencies:
       '@types/estree': 1.0.0
       estree-walker: 2.0.2
       picomatch: 2.3.1
+    optionalDependencies:
+      rollup: 3.29.0
 
   '@swc/core-darwin-arm64@1.3.83':
     optional: true
@@ -4404,7 +4328,7 @@ snapshots:
 
   '@types/uuid@9.0.1': {}
 
-  '@typescript-eslint/eslint-plugin@5.57.1(@typescript-eslint/parser@5.57.1)(eslint@8.38.0)(typescript@5.0.2)':
+  '@typescript-eslint/eslint-plugin@5.57.1(@typescript-eslint/parser@5.57.1(eslint@8.38.0)(typescript@5.0.2))(eslint@8.38.0)(typescript@5.0.2)':
     dependencies:
       '@eslint-community/regexpp': 4.5.1
       '@typescript-eslint/parser': 5.57.1(eslint@8.38.0)(typescript@5.0.2)
@@ -4418,6 +4342,7 @@ snapshots:
       natural-compare-lite: 1.4.0
       semver: 7.3.8
       tsutils: 3.21.0(typescript@5.0.2)
+    optionalDependencies:
       typescript: 5.0.2
     transitivePeerDependencies:
       - supports-color
@@ -4429,6 +4354,7 @@ snapshots:
       '@typescript-eslint/typescript-estree': 5.57.1(typescript@5.0.2)
       debug: 4.3.4
       eslint: 8.38.0
+    optionalDependencies:
       typescript: 5.0.2
     transitivePeerDependencies:
       - supports-color
@@ -4445,6 +4371,7 @@ snapshots:
       debug: 4.3.4
       eslint: 8.38.0
       tsutils: 3.21.0(typescript@5.0.2)
+    optionalDependencies:
       typescript: 5.0.2
     transitivePeerDependencies:
       - supports-color
@@ -4460,6 +4387,7 @@ snapshots:
       is-glob: 4.0.3
       semver: 7.3.8
       tsutils: 3.21.0(typescript@5.0.2)
+    optionalDependencies:
       typescript: 5.0.2
     transitivePeerDependencies:
       - supports-color
@@ -4484,20 +4412,20 @@ snapshots:
       '@typescript-eslint/types': 5.57.1
       eslint-visitor-keys: 3.4.0
 
-  '@vitejs/plugin-react-swc@3.3.2(vite@4.4.9)':
+  '@vitejs/plugin-react-swc@3.3.2(vite@4.4.9(@types/node@18.15.10)(terser@5.19.4))':
     dependencies:
       '@swc/core': 1.3.83
-      vite: 4.4.9(terser@5.19.4)
+      vite: 4.4.9(@types/node@18.15.10)(terser@5.19.4)
     transitivePeerDependencies:
       - '@swc/helpers'
 
-  '@vitejs/plugin-react@4.0.0(vite@4.3.2)':
+  '@vitejs/plugin-react@4.0.0(vite@4.3.2(@types/node@18.15.10)(terser@5.19.4))':
     dependencies:
       '@babel/core': 7.21.8
       '@babel/plugin-transform-react-jsx-self': 7.21.0(@babel/core@7.21.8)
       '@babel/plugin-transform-react-jsx-source': 7.19.6(@babel/core@7.21.8)
       react-refresh: 0.14.0
-      vite: 4.3.2(terser@5.19.4)
+      vite: 4.3.2(@types/node@18.15.10)(terser@5.19.4)
     transitivePeerDependencies:
       - supports-color
 
@@ -5300,7 +5228,7 @@ snapshots:
 
   is-core-module@2.11.0:
     dependencies:
-      has: '@nolyfill/has@1.0.21'
+      has: '@nolyfill/has@1.0.44'
 
   is-decimal@2.0.1: {}
 
@@ -5354,11 +5282,11 @@ snapshots:
       minimatch: 3.1.2
 
   jotai@2.0.3(react@18.2.0):
-    dependencies:
+    optionalDependencies:
       react: 18.2.0
 
   jotai@2.0.4(react@18.2.0):
-    dependencies:
+    optionalDependencies:
       react: 18.2.0
 
   js-sdsl@4.4.0: {}
@@ -6024,7 +5952,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  next-mdx-remote@4.4.1(react-dom@18.2.0)(react@18.2.0):
+  next-mdx-remote@4.4.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
       '@mdx-js/mdx': 2.3.0
       '@mdx-js/react': 2.3.0(react@18.2.0)
@@ -6035,19 +5963,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  next-seo@5.15.0(next@13.2.4)(react-dom@18.2.0)(react@18.2.0):
+  next-seo@5.15.0(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
-      next: 13.2.4(react-dom@18.2.0)(react@18.2.0)
+      next: 13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  next-themes@0.2.1(next@13.2.4)(react-dom@18.2.0)(react@18.2.0):
+  next-themes@0.2.1(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
-      next: 13.2.4(react-dom@18.2.0)(react@18.2.0)
+      next: 13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
 
-  next@13.2.4(react-dom@18.2.0)(react@18.2.0):
+  next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
       '@next/env': 13.2.4
       '@swc/helpers': 0.4.14
@@ -6074,9 +6002,9 @@ snapshots:
       - '@babel/core'
       - babel-plugin-macros
 
-  nextra-theme-docs@2.2.20(next@13.2.4)(nextra@2.2.20)(react-dom@18.2.0)(react@18.2.0):
+  nextra-theme-docs@2.2.20(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(nextra@2.2.20(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
-      '@headlessui/react': 1.7.13(react-dom@18.2.0)(react@18.2.0)
+      '@headlessui/react': 1.7.13(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@popperjs/core': 2.11.6
       clsx: 1.2.1
       flexsearch: 0.7.21
@@ -6084,16 +6012,16 @@ snapshots:
       git-url-parse: 13.1.0
       intersection-observer: 0.12.2
       match-sorter: 6.3.1
-      next: 13.2.4(react-dom@18.2.0)(react@18.2.0)
-      next-seo: 5.15.0(next@13.2.4)(react-dom@18.2.0)(react@18.2.0)
-      next-themes: 0.2.1(next@13.2.4)(react-dom@18.2.0)(react@18.2.0)
-      nextra: 2.2.20(next@13.2.4)(react-dom@18.2.0)(react@18.2.0)
+      next: 13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      next-seo: 5.15.0(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      next-themes: 0.2.1(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      nextra: 2.2.20(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
       scroll-into-view-if-needed: 3.0.6
       zod: 3.21.4
 
-  nextra@2.2.20(next@13.2.4)(react-dom@18.2.0)(react@18.2.0):
+  nextra@2.2.20(next@13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
       '@mdx-js/mdx': 2.3.0
       '@mdx-js/react': 2.3.0(react@18.2.0)
@@ -6103,8 +6031,8 @@ snapshots:
       gray-matter: 4.0.3
       katex: 0.16.4
       lodash.get: 4.4.2
-      next: 13.2.4(react-dom@18.2.0)(react@18.2.0)
-      next-mdx-remote: 4.4.1(react-dom@18.2.0)(react@18.2.0)
+      next: 13.2.4(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      next-mdx-remote: 4.4.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       p-limit: 3.1.0
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
@@ -6315,7 +6243,7 @@ snapshots:
 
   react-refresh@0.14.0: {}
 
-  react-transition-group@4.4.5(react-dom@18.2.0)(react@18.2.0):
+  react-transition-group@4.4.5(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
     dependencies:
       '@babel/runtime': 7.21.0
       dom-helpers: 5.2.1
@@ -6427,21 +6355,24 @@ snapshots:
     dependencies:
       glob: 7.2.3
 
-  rollup-plugin-typescript2@0.35.0(typescript@5.2.2):
+  rollup-plugin-typescript2@0.35.0(rollup@3.29.0)(typescript@5.2.2):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       find-cache-dir: 3.3.2
       fs-extra: 10.1.0
+      rollup: 3.29.0
       semver: 7.3.8
       tslib: 2.5.0
       typescript: 5.2.2
 
-  rollup-plugin-visualizer@5.9.2:
+  rollup-plugin-visualizer@5.9.2(rollup@3.29.0):
     dependencies:
       open: 8.4.2
       picomatch: 2.3.1
       source-map: 0.7.4
       yargs: 17.7.1
+    optionalDependencies:
+      rollup: 3.29.0
 
   rollup@3.21.5:
     optionalDependencies:
@@ -6766,7 +6697,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  uuid@9.0.0: {}
+  uuid@14.0.0: {}
 
   uvu@0.5.6:
     dependencies:
@@ -6798,7 +6729,7 @@ snapshots:
       unist-util-stringify-position: 3.0.3
       vfile-message: 3.1.4
 
-  vite-plugin-html@3.2.0(vite@4.4.9):
+  vite-plugin-html@3.2.0(vite@4.4.9(@types/node@18.15.10)(terser@5.19.4)):
     dependencies:
       '@rollup/pluginutils': 4.2.1
       colorette: 2.0.19
@@ -6812,30 +6743,33 @@ snapshots:
       html-minifier-terser: 6.1.0
       node-html-parser: 5.4.2
       pathe: 0.2.0
-      vite: 4.4.9(terser@5.19.4)
+      vite: 4.4.9(@types/node@18.15.10)(terser@5.19.4)
 
-  vite-plugin-singlefile@0.13.5(vite@4.4.9):
+  vite-plugin-singlefile@0.13.5(rollup@3.29.0)(vite@4.4.9(@types/node@18.15.10)(terser@5.19.4)):
     dependencies:
       micromatch: 4.0.5
-      vite: 4.4.9(terser@5.19.4)
+      rollup: 3.29.0
+      vite: 4.4.9(@types/node@18.15.10)(terser@5.19.4)
 
-  vite@4.3.2(terser@5.19.4):
+  vite@4.3.2(@types/node@18.15.10)(terser@5.19.4):
     dependencies:
       esbuild: 0.17.14
       postcss: 8.4.21
       rollup: 3.21.5
-      terser: 5.19.4
     optionalDependencies:
+      '@types/node': 18.15.10
       fsevents: 2.3.2
+      terser: 5.19.4
 
-  vite@4.4.9(terser@5.19.4):
+  vite@4.4.9(@types/node@18.15.10)(terser@5.19.4):
     dependencies:
       esbuild: 0.18.20
       postcss: 8.4.29
       rollup: 3.29.0
-      terser: 5.19.4
     optionalDependencies:
+      '@types/node': 18.15.10
       fsevents: 2.3.2
+      terser: 5.19.4
 
   vscode-oniguruma@1.7.0: {}
 
